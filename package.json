@@ -1,0 +1,17 @@
+{
+  "name": "wallp",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "dev": "serve",
+    "start": "serve",
+    "build": "echo 'Build script executed'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Motivational quotes app",
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
